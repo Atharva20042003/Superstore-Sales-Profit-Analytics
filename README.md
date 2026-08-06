@@ -82,6 +82,6 @@ This project provides a comprehensive analysis of sales performance, profitabili
 ---
 
 ## ✍️ Author & Contact
-- **Name:** Your Name
-- **GitHub:** [github.com/your-username](https://github.com/)
-- **LinkedIn:** [linkedin.com/in/your-profile](https://linkedin.com/)
+- **Name: Atharva Adkar
+          atharvadkar1313@gmail.com
+- 
